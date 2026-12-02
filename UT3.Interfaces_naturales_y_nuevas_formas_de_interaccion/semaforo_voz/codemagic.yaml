@@ -2,6 +2,7 @@ workflows:
   ios-unsigned:
     name: Compilar Semaforo iOS
     max_build_duration: 60
+    working_directory: nombre_de_tu_carpeta/semaforo_voz
     environment:
       flutter: stable
       xcode: latest
@@ -16,4 +17,4 @@ workflows:
           cp -r build/ios/iphoneos/Runner.app Payload/
           zip -r Runner.ipa Payload
     artifacts:
-      - Runner.ipa
+      - nombre_de_tu_carpeta/semaforo_voz/Runner.ipa
