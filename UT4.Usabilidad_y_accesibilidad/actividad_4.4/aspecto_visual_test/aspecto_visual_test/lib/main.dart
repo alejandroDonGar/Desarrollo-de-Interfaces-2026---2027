@@ -19,7 +19,7 @@ class AppRecetas extends StatelessWidget {
       darkTheme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
           seedColor: _semilla,
-          brightness: Brightness.dark,
+          brightness: Brightness.light,
         ),
       ),
       themeMode: ThemeMode.system, // claro u oscuro, según el móvil
